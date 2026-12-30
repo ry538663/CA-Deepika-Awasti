@@ -145,29 +145,29 @@ export function About() {
   const { deepika, satyam } = siteConfig.team;
 
   return (
-    <div className="pt-24 min-h-screen bg-warmwhite flex flex-col">
+    <div className="pt-[calc(72px+env(safe-area-inset-top))] sm:pt-[calc(80px+env(safe-area-inset-top))] lg:pt-[calc(96px+env(safe-area-inset-top))] min-h-screen bg-warmwhite flex flex-col">
       <SEO
         title="About Us"
         description="Learn about Income Gain Solutions & Co., founded by CA Deepika Awasthi and CA Satyam Gupta. Dedicated to transparent, ethical, and timely taxation and compliance services."
       />
 
       {/* 1. HERO SECTION (Existing, preserved) */}
-      <section className="py-16 md:py-24 bg-navy text-white text-center relative overflow-hidden">
+      <section className="py-12 sm:py-16 md:py-24 bg-navy text-white text-center relative overflow-hidden">
         <div className="absolute top-0 right-0 -mr-20 -mt-20 w-80 h-80 rounded-full bg-gold/10 blur-3xl pointer-events-none" />
         <div className="container mx-auto px-4 max-w-4xl relative z-10">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6 tracking-tight">
             About The Firm
           </h1>
-          <p className="text-lg md:text-xl text-white/80 leading-relaxed max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl text-white/80 leading-relaxed max-w-3xl mx-auto">
             Income Gain Solutions is established with the objective of simplifying taxation and compliance processes for individuals, startups, MSMEs, and business entities.
           </p>
-          <div className="flex flex-wrap justify-center gap-3 sm:gap-4 mt-10">
+          <div className="flex flex-wrap justify-center gap-2 sm:gap-3.5 mt-7 sm:mt-10">
             {values.map((value, idx) => (
               <div
                 key={idx}
-                className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full border border-white/20 text-sm font-medium backdrop-blur-sm"
+                className="flex items-center gap-1.5 sm:gap-2 bg-white/10 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full border border-white/20 text-xs sm:text-sm font-medium backdrop-blur-sm"
               >
-                <CheckCircle2 size={16} className="text-gold" />
+                <CheckCircle2 size={14} className="text-gold shrink-0 sm:w-4 sm:h-4" />
                 <span>{value}</span>
               </div>
             ))}
@@ -271,10 +271,10 @@ export function About() {
             className="mb-16"
           />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16">
             {/* Deepika Profile Card */}
-            <div className="flex flex-col bg-warmwhite/40 p-6 sm:p-8 rounded-3xl border border-border/70 shadow-sm hover:shadow-md transition-shadow">
-              <div className="aspect-[4/5] bg-warmwhite rounded-2xl mb-6 overflow-hidden relative border border-border/50">
+            <div className="flex flex-col bg-warmwhite/40 p-5 sm:p-8 rounded-2xl sm:rounded-3xl border border-border/70 shadow-sm hover:shadow-md transition-shadow">
+              <div className="aspect-[4/5] w-full max-w-sm mx-auto md:max-w-none bg-warmwhite rounded-2xl mb-5 sm:mb-6 overflow-hidden relative border border-border/50">
                 <img
                   src={deepika.image}
                   alt={deepika.name}
@@ -326,8 +326,8 @@ export function About() {
             </div>
 
             {/* Satyam Profile Card */}
-            <div className="flex flex-col bg-warmwhite/40 p-6 sm:p-8 rounded-3xl border border-border/70 shadow-sm hover:shadow-md transition-shadow">
-              <div className="aspect-[4/5] bg-warmwhite rounded-2xl mb-6 overflow-hidden relative border border-border/50">
+            <div className="flex flex-col bg-warmwhite/40 p-5 sm:p-8 rounded-2xl sm:rounded-3xl border border-border/70 shadow-sm hover:shadow-md transition-shadow">
+              <div className="aspect-[4/5] w-full max-w-sm mx-auto md:max-w-none bg-warmwhite rounded-2xl mb-5 sm:mb-6 overflow-hidden relative border border-border/50">
                 <img
                   src={satyam.image}
                   alt={satyam.name}
@@ -472,11 +472,11 @@ export function About() {
           <div className="relative">
             {/* Desktop connecting flow line */}
             <div
-              className="hidden md:block absolute top-12 left-14 right-14 h-0.5 bg-gradient-to-r from-gold/20 via-gold/60 to-gold/20 z-0 pointer-events-none"
+              className="hidden lg:block absolute top-12 left-14 right-14 h-0.5 bg-gradient-to-r from-gold/20 via-gold/60 to-gold/20 z-0 pointer-events-none"
               aria-hidden="true"
             />
 
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-6 relative z-10">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 relative z-10">
               {methodologySteps.map((item, idx) => (
                 <div
                   key={idx}
@@ -531,21 +531,21 @@ export function About() {
                 ))}
               </div>
 
-              <div className="pt-4 flex flex-wrap items-center gap-4">
+              <div className="pt-4 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4">
                 <Button
                   asChild
                   size="lg"
-                  className="bg-[#FF0000] hover:bg-[#CC0000] text-white font-semibold shadow-sm transition-all"
+                  className="w-full sm:w-auto bg-[#FF0000] hover:bg-[#CC0000] text-white font-semibold shadow-sm transition-all h-12"
                 >
                   <a
                     href={siteConfig.socials.youtube}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2"
+                    className="inline-flex items-center justify-center gap-2"
                   >
-                    <YouTubeIcon className="w-5 h-5" />
+                    <YouTubeIcon className="w-5 h-5 shrink-0" />
                     <span>Visit Our Channel</span>
-                    <ExternalLink size={15} />
+                    <ExternalLink size={15} className="shrink-0" />
                   </a>
                 </Button>
 
@@ -553,11 +553,11 @@ export function About() {
                   asChild
                   size="lg"
                   variant="outline"
-                  className="border-navy text-navy hover:bg-navy/5 font-semibold"
+                  className="w-full sm:w-auto border-navy text-navy hover:bg-navy/5 font-semibold h-12"
                 >
-                  <Link to="/ca-couple" className="inline-flex items-center gap-2">
+                  <Link to="/ca-couple" className="inline-flex items-center justify-center gap-2">
                     <span>Learn About The CA Couple</span>
-                    <ArrowRight size={16} />
+                    <ArrowRight size={16} className="shrink-0" />
                   </Link>
                 </Button>
               </div>
@@ -578,7 +578,7 @@ export function About() {
                 </p>
 
                 <div className="space-y-3 pt-2 border-t border-white/10">
-                  <div className="flex items-center justify-between text-sm">
+                  <div className="flex flex-wrap justify-between gap-2 text-sm">
                     <span className="text-white/70">Subscribers</span>
                     <span className="font-bold text-gold">1.63K+</span>
                   </div>

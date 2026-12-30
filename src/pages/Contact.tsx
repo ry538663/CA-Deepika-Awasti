@@ -347,7 +347,7 @@ I would like a consultation:
   };
 
   return (
-    <div className="pt-24 min-h-screen bg-warmwhite pb-28 sm:pb-24">
+    <div className="pt-[calc(72px+env(safe-area-inset-top))] sm:pt-[calc(80px+env(safe-area-inset-top))] lg:pt-[calc(96px+env(safe-area-inset-top))] min-h-screen bg-warmwhite pb-16 sm:pb-24">
       <SEO
         title="Contact Us | Income Gain Solutions & Co., Lucknow"
         description="Contact CA Deepika Awasthi at Income Gain Solutions & Co., Rajajipuram, Lucknow. Expert income tax, GST, project report and business advisory services. Call +91 83189 72751."
@@ -360,12 +360,12 @@ I would like a consultation:
       />
 
       {/* Header */}
-      <section className="py-14 md:py-18 text-center">
+      <section className="py-10 sm:py-14 md:py-18 text-center">
         <div className="container mx-auto px-4 max-w-3xl">
-          <h1 className="text-4xl md:text-5xl font-bold text-navy mb-4 tracking-tight">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-navy mb-3 sm:mb-4 tracking-tight">
             Get in Touch
           </h1>
-          <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
+          <p className="text-sm sm:text-base md:text-lg text-muted-foreground leading-relaxed">
             Have a taxation question, need bank-ready project documentation, or
             business registration advice? Talk to our professional team in
             Rajajipuram, Lucknow today.
@@ -374,10 +374,10 @@ I would like a consultation:
       </section>
 
       <section className="container mx-auto px-4 max-w-6xl">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-start mb-16 sm:mb-20">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start mb-12 sm:mb-20">
           {/* STEP 2: Contact Information Card (Left) */}
-          <div className="space-y-8">
-            <div className="bg-white rounded-3xl p-8 sm:p-10 border border-border shadow-sm">
+          <div className="space-y-6 sm:space-y-8 min-w-0">
+            <div className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 border border-border shadow-sm">
               <h2 className="text-2xl font-bold text-navy mb-6 pb-3 border-b border-border/60">
                 Contact Information
               </h2>
@@ -439,7 +439,7 @@ I would like a consultation:
                   <div className="w-12 h-12 rounded-xl bg-navy/5 flex items-center justify-center shrink-0 text-gold-dark mt-1">
                     <Mail size={24} />
                   </div>
-                  <div>
+                  <div className="min-w-0 flex-1">
                     <h3 className="font-bold text-navy text-base">Email Address</h3>
                     <p className="mt-1">
                       <a
@@ -529,7 +529,7 @@ I would like a consultation:
             </div>
 
             {/* Quick WhatsApp Card */}
-            <div className="bg-navy rounded-3xl p-7 text-white flex flex-col sm:flex-row items-center justify-between gap-5 shadow-sm border border-white/10">
+            <div className="bg-navy rounded-2xl sm:rounded-3xl p-5 sm:p-7 text-white flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-5 shadow-sm border border-white/10 text-center sm:text-left">
               <div>
                 <h3 className="text-lg font-bold text-white mb-1">
                   Prefer a Quick Chat?
@@ -540,7 +540,7 @@ I would like a consultation:
               </div>
               <Button
                 asChild
-                className="bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold shrink-0 shadow-md transition-all duration-200"
+                className="w-full sm:w-auto bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold shrink-0 shadow-md transition-all duration-200 h-11"
               >
                 <a
                   href={`https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(
@@ -556,7 +556,7 @@ I would like a consultation:
           </div>
 
           {/* STEP 4: Working Contact Form (Right) */}
-          <div className="bg-white rounded-3xl p-8 sm:p-10 border border-border shadow-sm">
+          <div className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 border border-border shadow-sm min-w-0">
             <h2 className="text-2xl font-bold text-navy mb-2">Send Us a Message</h2>
             <p className="text-sm text-muted-foreground mb-6">
               Fill in your details below and an expert from our team will reach out
@@ -783,7 +783,7 @@ I would like a consultation:
                     value={formData.service}
                     onChange={(e) => handleChange("service", e.target.value)}
                     onBlur={() => handleBlur("service")}
-                    className={`flex h-11 w-full items-center justify-between rounded-md border bg-warmwhite/50 px-3 py-2 text-sm text-navy ring-offset-background placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-gold focus:border-gold disabled:cursor-not-allowed disabled:opacity-50 ${
+                    className={`flex h-11 w-full items-center justify-between rounded-md border bg-warmwhite/50 px-3 py-2 text-base md:text-sm text-navy ring-offset-background placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-gold focus:border-gold disabled:cursor-not-allowed disabled:opacity-50 ${
                       touched.service && errors.service
                         ? "border-red-500"
                         : "border-input"
@@ -886,9 +886,9 @@ I would like a consultation:
         </div>
 
         {/* STEP 3: Google Map Card */}
-        <div className="bg-white rounded-3xl border border-border shadow-sm overflow-hidden mb-16 sm:mb-20">
-          <div className="px-6 py-4 bg-navy text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-white/10">
-            <div className="flex items-center gap-2.5">
+        <div className="bg-white rounded-2xl sm:rounded-3xl border border-border shadow-sm overflow-hidden mb-12 sm:mb-20">
+          <div className="px-4 sm:px-6 py-4 bg-navy text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-white/10">
+            <div className="flex items-center gap-2.5 min-w-0">
               <MapPin size={18} className="text-gold shrink-0" />
               <span className="font-semibold text-sm sm:text-base text-white">
                 Income Gain Solutions & Co. • Rajajipuram, Lucknow
@@ -898,13 +898,13 @@ I would like a consultation:
               href={siteConfig.mapsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white/10 hover:bg-gold hover:text-navy text-white text-xs font-semibold transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-3.5 py-2 sm:py-1.5 rounded-lg bg-white/10 hover:bg-gold hover:text-navy text-white text-xs font-semibold transition-colors shrink-0"
             >
               Open in Google Maps <ExternalLink size={13} />
             </a>
           </div>
 
-          <div className="w-full h-[360px] md:h-[400px] bg-warmwhite relative">
+          <div className="w-full h-[280px] sm:h-[360px] md:h-[400px] bg-warmwhite relative">
             <iframe
               src={siteConfig.mapsEmbedUrl}
               width="100%"
@@ -921,13 +921,13 @@ I would like a consultation:
       </section>
 
       {/* Banking & Institutional Association Section */}
-      <section className="bg-navy py-16 md:py-20 text-white border-y border-white/10">
+      <section className="bg-navy py-14 sm:py-16 md:py-20 text-white border-y border-white/10 overflow-hidden">
         <div className="container mx-auto px-4 max-w-5xl">
-          <div className="flex flex-col md:flex-row items-center gap-10 md:gap-14">
+          <div className="flex flex-col md:flex-row items-center gap-8 sm:gap-10 md:gap-14">
             <div className="md:w-1/3 flex justify-center">
-              <div className="w-40 h-40 sm:w-48 sm:h-48 rounded-full bg-white/5 border border-white/10 flex items-center justify-center relative">
+              <div className="w-32 h-32 sm:w-44 sm:h-44 rounded-full bg-white/5 border border-white/10 flex items-center justify-center relative">
                 <div className="absolute inset-0 rounded-full border border-gold/30 scale-110 animate-[ping_3s_cubic-bezier(0,0,0.2,1)_infinite] pointer-events-none" />
-                <Building size={56} className="text-gold" />
+                <Building size={48} className="text-gold sm:w-14 sm:h-14" />
               </div>
             </div>
             <div className="md:w-2/3 text-center md:text-left">
@@ -954,11 +954,11 @@ I would like a consultation:
                 ))}
               </div>
 
-              <div className="flex flex-wrap gap-4 justify-center md:justify-start">
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-4 justify-center md:justify-start">
                 <Button
                   asChild
                   size="lg"
-                  className="bg-gold hover:bg-gold-hover text-navy font-bold shadow-md"
+                  className="w-full sm:w-auto bg-gold hover:bg-gold-hover text-navy font-bold shadow-md h-12"
                 >
                   <a
                     href={`mailto:${siteConfig.email}?subject=Institutional%20Association%20Inquiry`}
@@ -969,7 +969,7 @@ I would like a consultation:
                 <Button
                   asChild
                   size="lg"
-                  className="border-2 border-white/40 text-white hover:bg-white/15 bg-transparent font-semibold shadow-sm"
+                  className="w-full sm:w-auto border-2 border-white/40 text-white hover:bg-white/15 bg-transparent font-semibold shadow-sm h-12"
                 >
                   <Link to="/about">Learn More About Us</Link>
                 </Button>

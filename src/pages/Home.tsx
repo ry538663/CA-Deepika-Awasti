@@ -24,7 +24,7 @@ export function Home() {
       />
 
       {/* Hero Section */}
-      <section className="relative mt-[80px] sm:mt-[96px] pt-20 pb-14 md:pt-48 md:pb-24 overflow-hidden min-h-[500px] sm:min-h-[560px] md:min-h-[620px] flex items-center">
+      <section className="relative mt-[calc(72px+env(safe-area-inset-top))] sm:mt-[calc(80px+env(safe-area-inset-top))] lg:mt-[calc(96px+env(safe-area-inset-top))] py-16 sm:py-24 lg:py-32 overflow-hidden min-h-[460px] sm:min-h-[540px] lg:min-h-[620px] flex items-center">
         {/* Video Background */}
         <div className="absolute inset-0 z-0">
           <video
@@ -52,7 +52,7 @@ export function Home() {
             </div>
 
             <motion.h1
-              className="text-2xl sm:text-4xl md:text-5xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight drop-shadow-[0_4px_20px_rgba(15,23,42,0.7)]"
+              className="text-[1.75rem] sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight drop-shadow-[0_4px_20px_rgba(15,23,42,0.7)]"
               {...fadeInUp}
             >
               Simplifying Taxation & Compliance for Individuals, Startups & MSMEs
@@ -97,21 +97,21 @@ export function Home() {
       <TrustBar />
 
       {/* Services Preview */}
-      <section className="py-20 md:py-28 bg-white">
+      <section className="py-14 sm:py-20 md:py-28 bg-white">
         <div className="container mx-auto px-4 md:px-6 max-w-6xl">
-          <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16 space-y-3 sm:space-y-4">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/15 text-gold-dark text-xs font-semibold uppercase tracking-wider border border-gold/25">
               Practice Areas
             </div>
-            <h2 className="text-3xl md:text-4xl font-bold text-navy tracking-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-navy tracking-tight">
               Comprehensive Financial Solutions
             </h2>
-            <p className="text-muted-foreground text-base sm:text-lg leading-relaxed">
+            <p className="text-muted-foreground text-sm sm:text-base md:text-lg leading-relaxed">
               Tailored taxation, statutory compliance, and banking documentation services designed for your business growth.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-8">
             <Card className="hover:shadow-lg transition-shadow border-border/70 rounded-2xl flex flex-col h-full group">
               <CardHeader>
                 <div className="w-12 h-12 rounded-xl bg-navy/5 flex items-center justify-center text-navy mb-4 group-hover:bg-navy group-hover:text-gold transition-colors">
@@ -194,17 +194,17 @@ export function Home() {
       </section>
 
       {/* The CA Couple Section */}
-      <section className="py-20 md:py-28 bg-warmwhite">
+      <section className="py-14 sm:py-20 md:py-28 bg-warmwhite overflow-hidden">
         <div className="container mx-auto px-4 md:px-6 max-w-6xl">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="space-y-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-center">
+            <div className="space-y-5 sm:space-y-6">
               <div className="inline-flex items-center gap-2 rounded-full bg-gold/15 px-3 py-1 text-xs font-semibold text-gold-dark border border-gold/25 uppercase tracking-wider">
                 Financial Awareness Platform
               </div>
-              <h2 className="text-3xl md:text-4xl font-bold text-navy tracking-tight">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-navy tracking-tight">
                 The CA Couple — Let's Grow Your Finances Together
               </h2>
-              <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
+              <p className="text-sm sm:text-base md:text-lg text-muted-foreground leading-relaxed">
                 Alongside our professional practice, we operate a financial awareness and knowledge-sharing platform dedicated to simplifying taxation and compliance concepts for entrepreneurs and founders.
               </p>
               <ul className="space-y-3">
@@ -214,34 +214,34 @@ export function Home() {
                   "Educate entrepreneurs about regulatory responsibilities",
                   "Encourage ethical and structured financial practices",
                 ].map((item, i) => (
-                  <li key={i} className="flex items-center gap-3 text-navy-secondary">
-                    <CheckCircle2 size={20} className="text-gold-dark shrink-0" />
+                  <li key={i} className="flex items-start sm:items-center gap-3 text-navy-secondary">
+                    <CheckCircle2 size={20} className="text-gold-dark shrink-0 mt-0.5 sm:mt-0" />
                     <span className="font-medium text-sm sm:text-base">{item}</span>
                   </li>
                 ))}
               </ul>
-              <div className="pt-4 flex flex-wrap gap-4">
+              <div className="pt-3 sm:pt-4 flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-4">
                 <Button
                   asChild
                   size="lg"
-                  className="bg-[#FF0000] hover:bg-[#CC0000] text-white font-semibold shadow-sm"
+                  className="w-full sm:w-auto bg-[#FF0000] hover:bg-[#CC0000] text-white font-semibold shadow-sm h-12"
                 >
                   <a
                     href={siteConfig.socials.youtube}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2"
+                    className="inline-flex items-center justify-center gap-2"
                   >
-                    <YouTubeIcon className="w-5 h-5" />
+                    <YouTubeIcon className="w-5 h-5 shrink-0" />
                     <span>Visit Our YouTube Channel</span>
-                    <ExternalLink size={15} />
+                    <ExternalLink size={15} className="shrink-0" />
                   </a>
                 </Button>
                 <Button
                   asChild
                   size="lg"
                   variant="outline"
-                  className="border-navy text-navy hover:bg-navy/5 font-semibold"
+                  className="w-full sm:w-auto border-navy text-navy hover:bg-navy/5 font-semibold h-12"
                 >
                   <Link to="/ca-couple">About The Initiative</Link>
                 </Button>

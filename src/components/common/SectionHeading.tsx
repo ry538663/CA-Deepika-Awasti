@@ -42,7 +42,7 @@ export function SectionHeading({
       )}
       <h2
         className={cn(
-          "text-3xl md:text-4xl font-bold tracking-tight",
+          "text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight",
           isDark ? "text-white" : "text-navy"
         )}
       >
@@ -51,7 +51,7 @@ export function SectionHeading({
       {description && (
         <p
           className={cn(
-            "text-base md:text-lg leading-relaxed",
+            "text-sm sm:text-base md:text-lg leading-relaxed",
             isDark ? "text-white/80" : "text-muted-foreground"
           )}
         >

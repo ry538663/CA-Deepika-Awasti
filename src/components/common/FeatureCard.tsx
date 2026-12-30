@@ -12,7 +12,7 @@ export function FeatureCard({ icon, title, description, className }: FeatureCard
   return (
     <div
       className={cn(
-        "group p-6 sm:p-7 rounded-2xl bg-white border border-border shadow-sm hover:shadow-md hover:border-gold/50 transition-all duration-300 flex flex-col h-full relative overflow-hidden",
+        "group p-5 sm:p-6 md:p-7 rounded-2xl bg-white border border-border shadow-sm hover:shadow-md hover:border-gold/50 transition-all duration-300 flex flex-col h-full relative overflow-hidden",
         className
       )}
     >

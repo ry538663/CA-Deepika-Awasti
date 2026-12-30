@@ -88,6 +88,7 @@ export const siteConfig = {
 
   theCaCouple: {
     youtube: "https://www.youtube.com/@The_CACouple",
+    youtubeChannelId: "UCGefy9qucRwIjaXvzkB_1Fg",
     instagram: "https://www.instagram.com/the_ca_couplesatyika/",
   },
 

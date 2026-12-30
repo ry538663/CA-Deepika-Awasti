@@ -5,7 +5,7 @@ export function TrustBar() {
 
   return (
     <div
-      className="w-full bg-white border-y border-border py-8 overflow-hidden select-none"
+      className="w-full bg-white border-y border-border py-6 sm:py-8 overflow-hidden select-none"
       aria-label="Empaneled organizations and institutions"
     >
       <div className="container mx-auto px-4 mb-4 text-center">
@@ -20,7 +20,7 @@ export function TrustBar() {
           {[...logos, ...logos, ...logos, ...logos].map((logo, index) => (
             <div
               key={index}
-              className="flex-shrink-0 mx-6 md:mx-12 flex items-center justify-center text-base sm:text-lg md:text-xl font-bold text-navy-secondary opacity-60 hover:opacity-100 transition-opacity cursor-default"
+              className="flex-shrink-0 mx-5 sm:mx-8 md:mx-12 flex items-center justify-center text-sm sm:text-lg md:text-xl font-bold text-navy-secondary opacity-60 hover:opacity-100 transition-opacity cursor-default whitespace-nowrap"
             >
               <span>{logo}</span>
             </div>

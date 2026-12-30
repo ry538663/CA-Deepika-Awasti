@@ -19,9 +19,9 @@ export function CTABanner({
   className,
 }: CTABannerProps) {
   return (
-    <section className={cn("py-16 md:py-20 bg-warmwhite", className)}>
+    <section className={cn("py-12 sm:py-16 md:py-20 bg-warmwhite", className)}>
       <div className="container mx-auto px-4 md:px-6 max-w-5xl">
-        <div className="relative rounded-3xl bg-navy text-white p-8 md:p-14 overflow-hidden shadow-xl border border-white/10">
+        <div className="relative rounded-2xl sm:rounded-3xl bg-navy text-white p-6 sm:p-10 md:p-14 overflow-hidden shadow-xl border border-white/10">
           {/* Subtle background glow */}
           <div className="absolute top-0 right-0 -mr-20 -mt-20 w-80 h-80 rounded-full bg-gold/15 blur-3xl pointer-events-none" />
           <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-72 h-72 rounded-full bg-navy-secondary/50 blur-3xl pointer-events-none" />
@@ -43,9 +43,9 @@ export function CTABanner({
               <Button
                 asChild
                 size="lg"
-                className="w-full sm:w-auto bg-gold hover:bg-gold-hover text-navy font-bold px-8 h-12 shadow-md transition-all group"
+                className="w-full sm:w-auto bg-gold hover:bg-gold-hover text-navy font-bold px-6 sm:px-8 h-12 shadow-md transition-all group"
               >
-                <Link to={buttonLink} className="inline-flex items-center gap-2">
+                <Link to={buttonLink} className="inline-flex items-center justify-center gap-2">
                   <span>{buttonText}</span>
                   <ArrowRight
                     size={18}

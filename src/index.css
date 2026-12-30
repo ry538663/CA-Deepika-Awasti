@@ -42,11 +42,14 @@
 
   html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
   }
 
   body {
     @apply bg-background text-foreground font-sans antialiased;
     min-height: 100vh;
+    min-height: 100svh;
     width: 100%;
     overflow-x: hidden;
     -webkit-text-size-adjust: 100%;
@@ -55,15 +58,20 @@
 
   #root {
     min-height: 100vh;
+    min-height: 100svh;
     width: 100%;
+    overflow-x: hidden;
   }
 
   img,
-  svg,
   video,
   canvas,
   iframe {
     display: block;
+    max-width: 100%;
+  }
+
+  svg {
     max-width: 100%;
   }
 
@@ -123,7 +131,7 @@
   span,
   a,
   button {
-    word-break: break-word;
+    overflow-wrap: break-word;
   }
 
   .container {

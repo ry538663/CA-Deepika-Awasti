@@ -13,9 +13,9 @@ export function Footer() {
   );
 
   return (
-    <footer className="bg-navy text-white pt-16 pb-8 border-t border-white/10">
+    <footer className="bg-navy text-white pt-14 sm:pt-16 pb-[max(5.5rem,calc(env(safe-area-inset-bottom)+4.5rem))] sm:pb-[max(2rem,env(safe-area-inset-bottom))] border-t border-white/10">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-12 mb-10 sm:mb-12">
           {/* Col 1: Brand & Bio */}
           <div className="space-y-4">
             <Link
@@ -227,15 +227,15 @@ export function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
-          <p className="text-white/60 text-sm">
+        <div className="border-t border-white/10 pt-6 sm:pt-8 flex flex-col md:flex-row justify-between items-center gap-3 sm:gap-4 text-center md:text-left">
+          <p className="text-white/60 text-xs sm:text-sm">
             © {currentYear} {siteConfig.firm.name} All Rights Reserved.
           </p>
-          <div className="flex gap-6">
-            <Link to="/contact" className="text-white/60 hover:text-white text-sm transition-colors">
+          <div className="flex flex-wrap justify-center gap-x-6 gap-y-2">
+            <Link to="/contact" className="text-white/60 hover:text-white text-xs sm:text-sm transition-colors">
               Schedule Consultation
             </Link>
-            <Link to="/about" className="text-white/60 hover:text-white text-sm transition-colors">
+            <Link to="/about" className="text-white/60 hover:text-white text-xs sm:text-sm transition-colors">
               About the Firm
             </Link>
           </div>
